@@ -21,7 +21,6 @@ export class AppComponent {
   ]
   selectedAnswer = "";
   selectAnswer(answer: string){
-    console.log(answer);
     this.selectedAnswer=answer;
   }
 }
