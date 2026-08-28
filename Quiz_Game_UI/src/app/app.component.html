@@ -1,23 +1,21 @@
-
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-</head>
-<body>
-
 <h1 class="welcome">Welcome to Quiz game</h1>
 <h3 class="welcome">Here you tackle with brain stroming question!</h3>
 <p class="welcome">Get ready</p>
-<h1>Questions</h1>
-<h3>{{question1}}</h3>
-<button (click)="selectAnswer(answers[0])">{{answers[0]}}</button>
-<button (click)="selectAnswer(answers[1])">{{answers[1]}}</button>
-<button (click)="selectAnswer(answers[2])">{{answers[2]}}</button>
-<button (click)="selectAnswer(answers[3])">{{answers[3]}}</button>
-<p>You selected : {{selectedAnswer}}</p>
 
-</body>
-</html>
+<p>Question {{ indexCurrentQuestion + 1 }} of {{ questions.length }}</p>
+<h3>{{currentQuestion.question}}</h3>
+@for (answer of currentQuestion.answers;track answer){
+    <button (click)="selectAnswer(answer)">
+        {{ answer }}
+    </button>
+}
+
+<p>You selected: {{selectedAnswer}} </p>
+
+@if (isCorrect===true){
+    <p>Correct</p>
+}
+@if (isCorrect===false){
+    <p>Wrong</p>
+}
+
