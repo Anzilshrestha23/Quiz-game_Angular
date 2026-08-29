@@ -8,85 +8,91 @@ import { RouterOutlet } from '@angular/router';
   templateUrl: './app.component.html',
   styleUrl: './app.component.css',
 
-  
+
 })
 export class AppComponent {
   title = 'quiz_game_app';
- 
-questions = [
 
-  {
-    question: "What is the only mammal capable of true, sustained flight?",
-    answers: [
-    "A) Flying squirrel",
-    "B) Sugar glider",
-    "C) Bat",
-    "D) Lemur"
-    ],
-    correctAnswer : "C) Bat"
-  },
-  {
-    question: "What is the fastest land animal in the world?",
-    answers: [
-      "A) Lion",
-      "B) Cheetah",
-      "C) Pronghorn antelope",
-      "D) Tiger"
-    ],
-    correctAnswer: "B) Cheetah"
-  },
+  questions = [
 
-  {
-    question: "Who painted the Mona Lisa?",
-    answers: [
-      "A) Vincent van Gogh",
-      "B) Pablo Picasso",
-      "C) Leonardo da Vinci",
-      "D) Claude Monet"
-    ],
-    correctAnswer: "C) Leonardo da Vinci"
-  },
+    {
+      question: "What is the only mammal capable of true, sustained flight?",
+      answers: [
+        "A) Flying squirrel",
+        "B) Sugar glider",
+        "C) Bat",
+        "D) Lemur"
+      ],
+      correctAnswer: "C) Bat"
+    },
+    {
+      question: "What is the fastest land animal in the world?",
+      answers: [
+        "A) Lion",
+        "B) Cheetah",
+        "C) Pronghorn antelope",
+        "D) Tiger"
+      ],
+      correctAnswer: "B) Cheetah"
+    },
 
-  {
-    question: "Which planet is known as the Red Planet?",
-    answers: [
-      "A) Venus",
-      "B) Saturn",
-      "C) Mars",
-      "D) Jupiter"
-    ],
-    correctAnswer: "C) Mars"
-  },
+    {
+      question: "Who painted the Mona Lisa?",
+      answers: [
+        "A) Vincent van Gogh",
+        "B) Pablo Picasso",
+        "C) Leonardo da Vinci",
+        "D) Claude Monet"
+      ],
+      correctAnswer: "C) Leonardo da Vinci"
+    },
 
-  {
-    question: "What is the longest river in the world?",
-    answers: [
-      "A) Amazon River",
-      "B) Nile River",
-      "C) Yangtze River",
-      "D) Mississippi River"
-    ],
-    correctAnswer: "B) Nile River"
-  }
-];
+    {
+      question: "Which planet is known as the Red Planet?",
+      answers: [
+        "A) Venus",
+        "B) Saturn",
+        "C) Mars",
+        "D) Jupiter"
+      ],
+      correctAnswer: "C) Mars"
+    },
+
+    {
+      question: "What is the longest river in the world?",
+      answers: [
+        "A) Amazon River",
+        "B) Nile River",
+        "C) Yangtze River",
+        "D) Mississippi River"
+      ],
+      correctAnswer: "B) Nile River"
+    }
+  ];
 
 
-  indexCurrentQuestion =0;
-  get currentQuestion(){
+  indexCurrentQuestion = 0;
+  get currentQuestion() {
     return this.questions[this.indexCurrentQuestion];
   }
 
-
   selectedAnswer = "";
-  isCorrect :boolean | null = null;
+  isCorrect: boolean | null = null;
 
 
-  selectAnswer(answer: string){
-    this.selectedAnswer=answer;
-    this.isCorrect= answer === this.currentQuestion.correctAnswer;
+
+  selectAnswer(answer: string) {
+    this.selectedAnswer = answer;
+    this.isCorrect = answer === this.currentQuestion.correctAnswer;
   }
 
-  
-  
+  nextquestion() {
+    if (this.indexCurrentQuestion < this.questions.length - 1) {
+      this.indexCurrentQuestion++;
+      this.selectedAnswer = "";
+      this.isCorrect = null;
+
+    }
+  }
 
 }
