@@ -70,20 +70,24 @@ export class AppComponent {
     }
   ];
 
-
   indexCurrentQuestion = 0;
+  selectedAnswer = "";
+  isCorrect: boolean | null = null;
+  score = 0;
+
   get currentQuestion() {
     return this.questions[this.indexCurrentQuestion];
   }
 
-  selectedAnswer = "";
-  isCorrect: boolean | null = null;
-
-
-
   selectAnswer(answer: string) {
+    if (this.selectedAnswer !== "") {
+      return;
+    }
     this.selectedAnswer = answer;
     this.isCorrect = answer === this.currentQuestion.correctAnswer;
+    if (this.isCorrect === true)
+      this.score++;
+
   }
 
   nextquestion() {
@@ -94,5 +98,4 @@ export class AppComponent {
 
     }
   }
-
 }
