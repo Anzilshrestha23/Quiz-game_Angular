@@ -67,6 +67,108 @@ export class AppComponent {
         "D) Mississippi River"
       ],
       correctAnswer: "B) Nile River"
+    },
+    {
+      question: "What is the capital city of France?",
+      answers: [
+        "A) London",
+        "B) Berlin",
+        "C) Paris",
+        "D) Madrid",
+
+      ],
+      correctAnswer: "C) Paris"
+    },
+    {
+      "question": "Which organ is responsible for pumping blood throughout the human body?",
+      "answers": [
+        "A) Lungs",
+        "B) Liver",
+        "C) Heart",
+        "D) Brain"
+      ],
+      "correctAnswer": "C) Heart"
+    },
+
+    {
+      "question": "Which country is home to the kangaroo?",
+      "answers": [
+        "A) South Africa",
+        "B) Australia",
+        "C) New Zealand",
+        "D) Canada"
+      ],
+      "correctAnswer": "B) Australia"
+    },
+    {
+      "question": "What is the smallest prime number?",
+      "answers": [
+        "A) 0",
+        "B) 1",
+        "C) 2",
+        "D) 3"
+      ],
+      "correctAnswer": "C) 2"
+    },
+    {
+      "question": "What is the capital city of Japan?",
+      "answers": [
+        "A) Beijing",
+        "B) Seoul",
+        "C) Kyoto",
+        "D) Tokyo"
+      ],
+      "correctAnswer": "D) Tokyo"
+    },
+    {
+      "question": "Which instrument is used to measure atmospheric pressure?",
+      "answers": [
+        "A) Thermometer",
+        "B) Barometer",
+        "C) Anemometer",
+        "D) Hygrometer"
+      ],
+      "correctAnswer": "B) Barometer"
+    },
+    {
+      "question": "How many bones are there in an adult human body?",
+      "answers": [
+        "A) 156",
+        "B) 206",
+        "C) 256",
+        "D) 306"
+      ],
+      "correctAnswer": "B) 206"
+    },
+    {
+      "question": "Which is the smallest ocean in the world?",
+      "answers": [
+        "A) Indian Ocean",
+        "B) Pacific Ocean",
+        "C) Atlantic Ocean",
+        "D) Arctic Ocean"
+      ],
+      "correctAnswer": "D) Arctic Ocean"
+    },
+    {
+      "question": "What is the currency used in the United Kingdom?",
+      "answers": [
+        "A) Euro",
+        "B) Dollar",
+        "C) Pound Sterling",
+        "D) Yen"
+      ],
+      "correctAnswer": "C) Pound Sterling"
+    },
+    {
+      "question": "Which planet is closest to the Sun?",
+      "answers": [
+        "A) Venus",
+        "B) Earth",
+        "C) Mercury",
+        "D) Mars"
+      ],
+      "correctAnswer": "C) Mercury"
     }
   ];
 
@@ -98,7 +200,4 @@ export class AppComponent {
 
     }
   }
-  
-
-  
 }
