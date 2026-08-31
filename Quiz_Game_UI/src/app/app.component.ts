@@ -200,4 +200,11 @@ export class AppComponent {
 
     }
   }
+
+  restartQuiz() {
+    this.indexCurrentQuestion = 0;
+    this.selectedAnswer = "";
+    this.isCorrect = null;
+    this.score = 0;
+  }
 }
